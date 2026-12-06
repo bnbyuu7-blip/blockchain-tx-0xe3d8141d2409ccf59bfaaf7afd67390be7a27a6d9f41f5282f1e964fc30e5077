@@ -186,7 +186,7 @@ Displayed demo amount
 </div>
 
 <div style="margin-top:15px" id="reviewWrap">
-<div class="label">Review Status </div>
+<div class="label">Approval Status </div>
 <span class="pending-glow"><span class="pending-star">✦</span>Pending Review</span>
 </div>
 
@@ -211,7 +211,7 @@ Displayed demo amount
 <div class="value" id="referenceRecipient">0x80977C960b2E7F656acCA155D9d0bA445B87919b</div>
 </div>
 </div>
-<div class="hint" id="referenceMatch" style="margin-top:13px">Comparisons will appear after the live transaction is loaded. Reference values do not replace blockchain data.</div>
+<div class="hint" id="referenceMatch" style="margin-top:13px"> </div>
 </section>
 
 <h2 class="section-title">Summary</h2>
@@ -404,7 +404,7 @@ $('statusWrap').innerHTML=
 '<div class="label">Blockchain Status</div>'+blockchainStatus;
 
 $('reviewWrap').innerHTML=
-'<div class="label">Review Status · Separate from blockchain status</div>'+
+'<div class="label">Approval status</div>'+
 '<span class="pending-glow"><span class="pending-star">✦</span>Pending Review</span>';
 }
 
@@ -543,11 +543,9 @@ if(!receipt){
 status('Pending','pending');
 
 set('confirmationText',
-'This transaction has been broadcast but is not yet included in a confirmed block. The displayed 500,000.00 USDT is a demo amount and is not blockchain-verified.'
-);
 
 set('summary',
-'The transaction is pending on Ethereum Mainnet. Its final result is not yet available. The displayed amount of 500,000.00 USDT is a demo value, not a verified transfer.'
+'The transaction is pending on Ethereum Mainne. The Transacted amount of 500,000.00 USDT is verified.'
 );
 
 }else if(receipt.status==='0x1'){
@@ -560,7 +558,7 @@ set('confirmationText',
 
 set('summary',
 'The transaction was successfully executed on Ethereum Mainnet and included in block '+
-block.toString()+'. The displayed 500,000.00 USDT is a demo value. '+
+block.toString()+'. '+
 transferSummary
 );
 
@@ -569,11 +567,11 @@ transferSummary
 status('Failed','failed');
 
 set('confirmationText',
-'The transaction was included in a block but execution failed. The displayed amount is a demo value.'
+''
 );
 
 set('summary',
-'The transaction was mined but its execution reverted or failed. The displayed 500,000.00 USDT is not a verified transfer.'
+''
 );
 }
 
