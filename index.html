@@ -14,9 +14,9 @@ body.dark{--ink:#eef1f5;--muted:#a5adba;--line:#303744;--bg:#10151d;--soft:#171e
 </head>
 <body>
 <header class="top">
-  <div class="brand"><span class="brand-mark">Ξ</span>ChainScope</div>
+  <div class="brand"><span class="brand-mark">Ξ</span>Fedchain</div>
   <form class="search" id="searchForm"><input id="hashInput" aria-label="Transaction hash" placeholder="Enter an address, transaction hash..." autocomplete="off" value="0xe3d8141d2409ccf59bfaaf7afd67390be7a27a6d9f41f5282f1e964fc30e5077"><button aria-label="Search">⌕</button></form>
-  <button class="theme-toggle" id="themeToggle" type="button">🌙 Dark</button><button class="menu" aria-label="Menu">☰</button>
+  <button class="theme-toggle" id="themeToggle" type="button">🌙 Dark</button><button class="menu" aria-label="Menu"></button>
 </header>
 <main class="wrap">
   <div class="crumb">Home　›　Transactions　›　<span id="crumbHash">Enter a transaction hash</span></div>
@@ -32,7 +32,7 @@ body.dark{--ink:#eef1f5;--muted:#a5adba;--line:#303744;--bg:#10151d;--soft:#171e
       <div class="field"><div class="label">From</div><div class="address-line"><span class="address-icon">↗</span><div class="value" id="from">—</div><button class="copy" data-copy="from" aria-label="Copy sender">▢</button></div></div>
       <div class="field"><div class="label">To</div><div class="address-line"><span class="address-icon">↙</span><div class="value" id="to">—</div><button class="copy" data-copy="to" aria-label="Copy recipient">▢</button></div></div>
     </div>
-    <div style="margin-top:17px" id="statusWrap"><span class="status unknown"><span class="dot"></span>Awaiting transaction</span></div>
+    <div style="margin-top:17px" id="statusWrap"><span class="status unknown"><span class="dot"></span>Awaiting Approval</span></div>
   </section>
   <div class="callout"><div class="bubble">↗</div><p id="confirmationText">Enter a transaction hash above to retrieve its current on-chain status and details. Data is read directly from a public Ethereum RPC endpoint.</p></div>
   <h2 class="section-title">Reference details</h2>
